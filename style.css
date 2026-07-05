@@ -1,0 +1,492 @@
+/* RESET DE ESTILOS BASES */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+ 
+body {
+    background-color: #ffffff;
+    color: #111111;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* BARRA DE NAVEGAÇÃO */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 48px;
+    height: 60px;
+    background-color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo a {
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.nav-links a {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0 12px;
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.nav-links a:hover {
+    border-color: #111111;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.search-bar {
+    background-color: #f5f5f5;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 100px;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-bar:hover {
+    background-color: #e5e5e5;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* BANNER PRINCIPAL (HERO) */
+.hero-section {
+    padding: 0 48px;
+    margin-bottom: 48px;
+}
+
+.hero-image {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.3)), url('https://i.pinimg.com/1200x/d6/30/f4/d630f4b9cc641730f2794cd249524a7c.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    display: flex;
+    align-items: flex-end;
+    padding: 48px;
+    border-radius: 4px;
+}
+
+.hero-content {
+    color: #ffffff;
+    max-width: 600px;
+}
+
+.hero-content span {
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 900;
+    margin: 8px 0 16px 0;
+    line-height: 1;
+}
+
+.hero-content p {
+    font-size: 16px;
+    margin-bottom: 24px;
+}
+
+/* BOTÕES */
+.btn {
+    display: inline-block;
+    padding: 8px 24px;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 14px;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn-dark {
+    background-color: #ffffff;
+    color: #111111;
+    margin-right: 8px;
+}
+
+.btn:hover {
+    opacity: 0.8;
+    transform: scale(1.02);
+}
+
+/* CONTEÚDO PRINCIPAL (GRADE DE PRODUTOS) */
+.container {
+    padding: 0 48px;
+    margin-bottom: 64px;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.category-card {
+    position: relative;
+    overflow: hidden;
+    height: 450px;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.category-card:hover img {
+    transform: scale(1.03);
+}
+
+.card-info {
+    position: absolute;
+    bottom: 24px;
+    left: 24px;
+    color: #ffffff;
+}
+
+.card-info h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+.btn-link {
+    background-color: #ffffff;
+    color: #111111;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* RODAPÉ */
+.footer {
+    background-color: #111111;
+    color: #7e7e7e;
+    text-align: center;
+    padding: 40px 24px;
+    font-size: 12px;
+}
+/* ==========================================================================
+   1. RESET DE ESTILOS BASES (Comum para todas as páginas)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #111111;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ==========================================================================
+   2. BARRA DE NAVEGAÇÃO (Presente em todas as abas)
+   ========================================================================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 48px;
+    height: 60px;
+    background-color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo a {
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.nav-links a {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0 12px;
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.nav-links a:hover, 
+.nav-links a.active { /* Link aceso indicando em qual aba o usuário está */
+    border-color: #111111;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.search-bar {
+    background-color: #f5f5f5;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 100px;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-bar:hover {
+    background-color: #e5e5e5;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* CONTAINER GERAL DE CONTEÚDO */
+.container {
+    padding: 0 48px;
+    margin-bottom: 64px;
+}
+
+/* ==========================================================================
+   3. ESTILOS EXCLUSIVOS DA HOME (index.html)
+   ========================================================================== */
+.hero-section {
+    padding: 0 48px;
+    margin-bottom: 48px;
+}
+
+.hero-image {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.3)), url('https://i.pinimg.com/1200x/d6/30/f4/d630f4b9cc641730f2794cd249524a7c.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    display: flex;
+    align-items: flex-end;
+    padding: 48px;
+    border-radius: 4px;
+}
+
+.hero-content {
+    color: #ffffff;
+    max-width: 600px;
+}
+
+.hero-content span {
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 900;
+    margin: 8px 0 16px 0;
+    line-height: 1;
+}
+
+.hero-content p {
+    font-size: 16px;
+    margin-bottom: 24px;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+/* Grade de Categorias da Home */
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.category-card {
+    position: relative;
+    overflow: hidden;
+    height: 450px;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.category-card:hover img {
+    transform: scale(1.03);
+}
+
+.card-info {
+    position: absolute;
+    bottom: 24px;
+    left: 24px;
+    color: #ffffff;
+}
+
+.card-info h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+/* Botões da Home */
+.btn {
+    display: inline-block;
+    padding: 8px 24px;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 14px;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn-dark {
+    background-color: #ffffff;
+    color: #111111;
+    margin-right: 8px;
+}
+
+.btn:hover {
+    opacity: 0.8;
+    transform: scale(1.02);
+}
+
+.btn-link {
+    background-color: #ffffff;
+    color: #111111;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* ==========================================================================
+   4. ESTILOS DAS NOVAS ABAS (Coleção, Masculino, Feminino, Acessórios)
+   ========================================================================== */
+
+/* Topo / Título de cada aba interna */
+.page-header {
+    padding: 48px;
+    text-align: left;
+    max-width: 800px;
+}
+
+.page-header h1 {
+    font-size: 32px;
+    font-weight: 900;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+}
+
+.page-header p {
+    font-size: 16px;
+    color: #757575;
+    line-height: 1.5;
+}
+
+/* Grade de Produtos das Abas Internas (Estilo E-commerce Clean) */
+.products-grid {
+    display: grid;
+    /* auto-fill cria colunas automáticas de no mínimo 280px dependendo do tamanho da tela */
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.product-card {
+    cursor: pointer;
+    margin-bottom: 24px;
+}
+
+.product-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Força todas as imagens a ficarem perfeitamente quadradas */
+    object-fit: cover;
+    background-color: #f6f6f6;
+    transition: opacity 0.2s ease;
+}
+
+.product-card:hover img {
+    opacity: 0.85; /* Efeito visual sutil ao passar o mouse na foto */
+}
+
+.product-info {
+    padding-top: 12px;
+}
+
+.product-info h4 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #111111;
+}
+
+.product-info .category {
+    font-size: 14px;
+    color: #757575;
+    margin: 4px 0;
+}
+
+.product-info .price {
+    font-size: 16px;
+    font-weight: 600;
+    color: #111111;
+    margin-top: 6px;
+}
+
+/* ==========================================================================
+   5. RODAPÉ (Comum para todas as páginas)
+   ========================================================================== */
+.footer {
+    background-color: #111111;
+    color: #7e7e7e;
+    text-align: center;
+    padding: 40px 24px;
+    font-size: 12px;
+    margin-top: 40px;
+}
